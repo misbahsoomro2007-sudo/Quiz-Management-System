@@ -1,0 +1,21 @@
+Username: admin
+Score: 4
+-------------------------------
+Username: admin
+Score: 3
+-------------------------------
+Username: admin
+Score: 0
+-------------------------------
+Username: admin
+Score: 1
+-------------------------------
+Username: admin
+Score: 1
+-------------------------------
+Username: admin
+Score: 3
+-------------------------------
+Username: admin
+Score: 2
+-------------------------------
